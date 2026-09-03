@@ -6,7 +6,7 @@
 
 ### Découvrir
 
-- [🏠 Accueil](https://github.com/CraftersWeb/Nidou/wiki/Accueil)
+- [🏠 Accueil](https://github.com/CraftersWeb/Nidou/wiki)
 - [💡 Concept](https://github.com/CraftersWeb/Nidou/wiki/Concept)
 - [✨ Fonctionnalités](https://github.com/CraftersWeb/Nidou/wiki/Fonctionnalités)
 - [🎨 UX / UI](https://github.com/CraftersWeb/Nidou/wiki/UX-UI)
