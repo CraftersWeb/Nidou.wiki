@@ -22,7 +22,7 @@ La roadmap de Nidou évoluera au fur et à mesure de la validation du concept.
 ## Phase 3 — Intégrations ⚪
 
 * [ ] Étude technique de PRONOTE
-* [ ] Étude technique de School & Go
+* [ ] Étude technique de Skolengo
 * [ ] Mise en place des premières intégrations
 * [ ] Synchronisation des données
 * [ ] Gestion des erreurs de synchronisation
